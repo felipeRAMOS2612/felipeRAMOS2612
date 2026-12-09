@@ -68,10 +68,10 @@ Mi pasión está en el **backend robusto**, la **arquitectura limpia** y la **ci
 <table style="border:none;border-collapse:collapse;margin:0 auto;">
 <tr style="border:none;">
 <td style="border:none;padding-right:15px;vertical-align:top;">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=feliperamos2612&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&title_color=70a5fd&icon_color=bf91f3&text_color=c0caf5&bg_color=1a1b27&cache_buster=1" height="195" alt="Stats Generales" />
+<img src="https://github-readme-stats-alpha-ruby-28.vercel.app/api?username=feliperamos2612&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&title_color=70a5fd&icon_color=bf91f3&text_color=c0caf5&bg_color=1a1b27&cache_seconds=86400" height="195" alt="Stats Generales" />
 </td>
 <td style="border:none;padding-left:15px;vertical-align:top;">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=feliperamos2612&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=70a5fd&text_color=c0caf5&bg_color=1a1b27&cache_buster=1" height="195" alt="Lenguajes Top" />
+<img src="https://github-readme-stats-alpha-ruby-28.vercel.app/api/top-langs/?username=feliperamos2612&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=70a5fd&text_color=c0caf5&bg_color=1a1b27&cache_seconds=86400" height="195" alt="Lenguajes Top" />
 </td>
 </tr>
 </table>
