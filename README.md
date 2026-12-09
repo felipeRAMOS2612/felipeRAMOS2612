@@ -27,7 +27,7 @@ Mi pasión está en el **backend robusto**, la **arquitectura limpia** y la **ci
 
 - 🧠 **Filosofía:** Clean Architecture, SOLID, DDD & Design Patterns.
 - 🛡️ **Seguridad:** Investigación activa en vulnerabilidades (CVEs), Pentesting y Hardening.
-- 🎸 **Hobbies:** Tocar guitarra, Gaming (Bloons TD 🎈) y Anime.
+- 🎸 **Hobbies:** Tocar guitarra, Gaming (Bloons TD 🎈, Mobile legend🎮) y Anime.
 
 ---
 
